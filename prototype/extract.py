@@ -17,6 +17,8 @@ import re
 from anthropic import Anthropic
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 load_dotenv()
 client = Anthropic()
 MODEL = os.getenv("MODEL", "claude-sonnet-4-5")
